@@ -1,49 +1,61 @@
 # Hi, I'm Fahad 👋
 
-**MSc FinTech student @ National College of Ireland**  
-Building at the intersection of AI, finance, and blockchain.
+**MSc FinTech — National College of Ireland**
+Specialising in fraud detection, credit risk analytics, and regulatory compliance.
 
 ---
 
 ## 🧠 About Me
 
-- 🎓 MSc in Financial Technology — National College of Ireland
-- 🔬 Research focus: Explainable AI, reinforcement learning in finance, and blockchain systems
-- 🌍 Interested in responsible AI, EU AI Act compliance, and sustainable investing
-- 📫 Reach me: **fahadlatheef005@gmail.com**
+- 🎓 MSc in Financial Technology — National College of Ireland (2024–2026)
+- 🔬 Research: AI-driven fraud detection, credit risk modelling, EU AI Act compliance & human oversight
+- 🛡️ Domain focus: Financial crime prevention, AML/KYC analytics, prudential credit risk, regulatory data analysis
+- 📊 Projects span real datasets — Bank Account Fraud (NeurIPS), ULB Credit Card, META options chain
+- 📫 **fahadlatheef005@gmail.com**
 
 ---
 
-## 🛠 Tech Stack
+## 🛠 Skills & Tools
 
+**Languages & Analysis**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+
+**ML & Modelling**
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-189BCE?style=flat)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-Explainability-blueviolet?style=flat)
+
+**Compliance & Risk Frameworks**
+![EU AI Act](https://img.shields.io/badge/EU%20AI%20Act-Art.14%20Compliance-003399?style=flat)
+![AML](https://img.shields.io/badge/AML%2FKYC-Analytics-darkgreen?style=flat)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔍 [Automation Bias in AI Fraud Detection](https://github.com/fahlatheef-creator/automation-bias-fraud-detection)
-End-to-end research pipeline investigating whether counterfactual explanations (DiCE) reduce automation bias in AI-assisted financial fraud detection. Includes a calibrated FFNN/XGBoost model on the Bank Account Fraud dataset, a pre-registered within-subjects behavioural study (n=35), and a Streamlit participant interface.
-`Python` `TensorFlow` `XGBoost` `DiCE` `SHAP` `Streamlit` `Explainable AI`
+### 🔍 [Fraud Detection & EU AI Act Compliance Study](https://github.com/fahlatheef-creator/automation-bias-fraud-detection)
+End-to-end fraud detection pipeline (FFNN + XGBoost, ROC-AUC 0.876) on the Bank Account Fraud dataset. Pre-registered behavioural study (n=35) testing whether counterfactual explanations reduce automation bias — directly addressing **EU AI Act Article 14** human oversight requirements.
+> Key finding: 71% of decisions made in under 5 seconds — explanation display alone does not satisfy Article 14 intent.
+
+`Python` `XGBoost` `TensorFlow` `SHAP` `DiCE` `Streamlit` `Regulatory Compliance`
 
 ---
 
-### 🤖 [RL-Driven Sustainable Crypto Robo-Advisor](https://github.com/fahlatheef-creator/rl-crypto-robo-advisor)
-Conceptual framework for a PPO-based reinforcement learning robo-advisor that optimises cryptocurrency portfolios (BTC, ETH, LTC) along the ESG-efficient frontier. Combines multi-objective reward design (returns + volatility penalty + ESG score) with SHAP explainability.
-`Python` `Reinforcement Learning` `PPO` `ESG Investing` `Portfolio Optimisation`
+### 💳 [Payments Fraud Detection — Advanced Pipeline](https://github.com/fahlatheef-creator/payments-fraud-detection)
+Production-style fraud detection on the ULB Credit Card dataset (284,807 transactions, 0.17% fraud prevalence). Covers SMOTE class balancing, XGBoost, LightGBM, precision-recall threshold tuning, and SHAP explainability.
+
+`Python` `XGBoost` `LightGBM` `SMOTE` `SHAP` `AML Analytics`
 
 ---
 
-### ⛓️ [Blockchain Token & NFT Deployment](https://github.com/fahlatheef-creator/blockchain-erc20-erc721)
-Deployed ERC-20 fungible tokens (200 BCTech tokens) and ERC-721 NFTs (Snow Leopard collection) on the Ethereum Sepolia testnet using Remix IDE and MetaMask. Includes contract addresses verified on Etherscan.
-`Solidity` `ERC-20` `ERC-721` `Ethereum` `Remix IDE` `MetaMask` `Pinata IPFS`
+### 📊 [Credit Risk Analysis & Crypto Fines EDA](https://github.com/fahlatheef-creator/payments-ca1-analysis)
+Section 1: EDA of a global crypto enforcement fines database — jurisdictions, violation types, temporal trends (2009–2024). Section 2: Credit risk classification (Logistic Regression, Random Forest, XGBoost, DNN) with class imbalance handling.
+
+`Python` `Credit Risk` `Regulatory Data` `Decision Tree` `DNN` `FinCrime EDA`
 
 ---
 
@@ -53,4 +65,4 @@ Deployed ERC-20 fungible tokens (200 BCTech tokens) and ERC-721 NFTs (Snow Leopa
 
 ---
 
-*"The goal is not to automate decisions — it's to augment them responsibly."*
+*"Compliance without understanding is just box-ticking. The goal is meaningful oversight."*
