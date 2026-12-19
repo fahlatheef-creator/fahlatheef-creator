@@ -1,68 +1,30 @@
-# Hi, I'm Fahad 👋
+# Fahad Abdul Latheef
 
-**MSc FinTech — National College of Ireland**
-Specialising in fraud detection, credit risk analytics, and regulatory compliance.
+First-Class MSc FinTech graduate (National College of Ireland, September 2025 to October 2026), based in Dublin. I work on fraud detection, credit risk and market risk, with a background in accounts and internal audit.
 
----
+Looking for risk, financial analysis, fraud and AML/KYC roles in Ireland. Available immediately.
 
-## 🧠 About Me
+- Email: fahadlatheef005@gmail.com
+- LinkedIn: https://www.linkedin.com/in/fahad-latheef
 
-- 🎓 MSc in Financial Technology — National College of Ireland (2024–2026)
-- 🔬 Research: AI-driven fraud detection, credit risk modelling, EU AI Act compliance & human oversight
-- 🛡️ Domain focus: Financial crime prevention, AML/KYC analytics, prudential credit risk, regulatory data analysis
-- 📊 Projects span real datasets — Bank Account Fraud (NeurIPS), ULB Credit Card, META options chain
-- 📫 **fahadlatheef005@gmail.com**
+## Main projects
 
----
+| Project | What it does | Key result |
+|---|---|---|
+| [Card fraud detection](https://github.com/fahlatheef-creator/payments-fraud-detection) | 18 model and data setups on 283,726 card transactions, ranked by fraud caught and by cost | Moving the alert threshold cut simulated cost by 25% |
+| [Credit default and crypto fines](https://github.com/fahlatheef-creator/payments-ca1-analysis) | Five default models on 30,000 card accounts, and an analysis of 112 crypto enforcement cases | Random Forest, 0.78 ROC-AUC |
+| [Automation bias in AI fraud detection](https://github.com/fahlatheef-creator/automation-bias-fraud-detection) | MSc dissertation: fraud models on 1,000,000 applications, plus an experiment with 35 people | 71% of decisions took under 5 seconds |
+| [Market risk and interest rate risk](https://github.com/fahlatheef-creator/market-risk-regulatory-capital) | Value at Risk, bond stress testing and option pricing in Python, R and Excel VBA | 10-day 99% VaR of 12.9% |
 
-## 🛠 Skills & Tools
+## Other projects
 
-**Languages & Analysis**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+- [American option pricing with machine learning](https://github.com/fahlatheef-creator/ml-option-pricing)
+- [Silent Failure: testing an AML monitoring system](https://github.com/fahlatheef-creator/silent-failure) (SQL and Python, built with AI coding tools)
+- [ASML equity valuation](https://github.com/fahlatheef-creator/asml-equity-valuation) (Excel and Python, built with AI coding tools)
+- [ERC-20 and ERC-721 tokens on a test network](https://github.com/fahlatheef-creator/blockchain-erc20-erc721)
+- [Sustainable crypto robo-advisor](https://github.com/fahlatheef-creator/rl-crypto-robo-advisor) (design proposal)
+- [Review: adversarial attacks on BERT credit scoring](https://github.com/fahlatheef-creator/adversarial-credit-scoring-review)
 
-**ML & Modelling**
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189BCE?style=flat)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![SHAP](https://img.shields.io/badge/SHAP-Explainability-blueviolet?style=flat)
+## Tools
 
-**Compliance & Risk Frameworks**
-![EU AI Act](https://img.shields.io/badge/EU%20AI%20Act-Art.14%20Compliance-003399?style=flat)
-![AML](https://img.shields.io/badge/AML%2FKYC-Analytics-darkgreen?style=flat)
-
----
-
-## 🚀 Featured Projects
-
-### 🔍 [Fraud Detection & EU AI Act Compliance Study](https://github.com/fahlatheef-creator/automation-bias-fraud-detection)
-End-to-end fraud detection pipeline (FFNN + XGBoost, ROC-AUC 0.876) on the Bank Account Fraud dataset. Pre-registered behavioural study (n=35) testing whether counterfactual explanations reduce automation bias — directly addressing **EU AI Act Article 14** human oversight requirements.
-> Key finding: 71% of decisions made in under 5 seconds — explanation display alone does not satisfy Article 14 intent.
-
-`Python` `XGBoost` `TensorFlow` `SHAP` `DiCE` `Streamlit` `Regulatory Compliance`
-
----
-
-### 💳 [Payments Fraud Detection — Advanced Pipeline](https://github.com/fahlatheef-creator/payments-fraud-detection)
-Production-style fraud detection on the ULB Credit Card dataset (284,807 transactions, 0.17% fraud prevalence). Covers SMOTE class balancing, XGBoost, LightGBM, precision-recall threshold tuning, and SHAP explainability.
-
-`Python` `XGBoost` `LightGBM` `SMOTE` `SHAP` `AML Analytics`
-
----
-
-### 📊 [Credit Risk Analysis & Crypto Fines EDA](https://github.com/fahlatheef-creator/payments-ca1-analysis)
-Section 1: EDA of a global crypto enforcement fines database — jurisdictions, violation types, temporal trends (2009–2024). Section 2: Credit risk classification (Logistic Regression, Random Forest, XGBoost, DNN) with class imbalance handling.
-
-`Python` `Credit Risk` `Regulatory Data` `Decision Tree` `DNN` `FinCrime EDA`
-
----
-
-## 📊 GitHub Stats
-
-![Fahad's GitHub stats](https://github-readme-stats.vercel.app/api?username=fahlatheef-creator&show_icons=true&theme=default&hide_border=true)
-
----
-
-*"Compliance without understanding is just box-ticking. The goal is meaningful oversight."*
+Python (pandas, NumPy, scikit-learn, XGBoost, LightGBM, TensorFlow/Keras, SHAP, DiCE), R, Excel and VBA, Power BI, SQL (foundation level), Git
